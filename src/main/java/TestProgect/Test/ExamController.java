@@ -17,7 +17,7 @@ public class ExamController {
         this.examinerService = examinerService;
     }
 
-    // GET /exam/get/{amount} — получить случайные вопросы
+    // GET /exam/get/{amount} — получить случайные вопросы- string
     // http://localhost:8080/exam/get/3
     @GetMapping("/get/{amount}")
     public Collection<Question> getQuestions(@PathVariable int amount) {
